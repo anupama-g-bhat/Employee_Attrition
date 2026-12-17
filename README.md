@@ -5,15 +5,19 @@ An interactive data analytics dashboard built with **Python** and **Streamlit** 
 ---
 
 ## 📁 Project Structure
-
 ```
 ├── app.py                                        # Main Streamlit dashboard (single file)
 ├── WA_Fn-UseC_-HR-Employee-Attrition.csv        # IBM HR dataset (1,470 rows × 35 columns)
 ├── requirements.txt                              # Python dependencies
 ├── Employee_Attrition_Report.docx               # Full project report
+├── powerbi/                                      # Power BI dashboard
+│   ├── 01_overview.png                           # Screenshot: KPI overview
+│   ├── 02_Who_is_leaving.png                     # Screenshot: attrition by department and role
+│   ├── 03_drivers.png                            # Screenshot: factors linked to attrition
+│   ├── 04_insights_&_recommendation...png        # Screenshot: insights and recommendations
+│   └── Attrition_Analysis.pdf                    # Static PDF export of the report
 └── README.md                                     # This file
 ```
-
 ---
 
 ## 📊 Dataset
@@ -144,7 +148,27 @@ A full professional report is available at [`Employee_Attrition_Report.docx`](Em
 - Key Findings, Conclusion, Future Scope, and References
 
 ---
+## 📊 Power BI Dashboard
 
+The same IBM HR dataset, analysed in Power BI Desktop as a no-code alternative to the Streamlit app.
+
+### Pages
+| Page | What it shows |
+|------|---------------|
+| Overview | KPI cards: total employees, attrition rate, average tenure |
+| Who is leaving | Attrition by department and job role |
+| Drivers | Overtime, job satisfaction and other factors linked to attrition |
+| Insights & recommendations | Key findings and suggested actions |
+
+### Preview
+![Overview](powerbi/01_overview.png)
+![Who is leaving](powerbi/02_Who_is_leaving.png)
+![Drivers](powerbi/03_drivers.png)
+
+### Report
+- **Static report:** [Attrition_Analysis.pdf](powerbi/Attrition_Analysis.pdf)
+
+  
 ## 📦 Requirements
 
 ```
